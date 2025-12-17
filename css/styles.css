@@ -1,0 +1,412 @@
+/***************************************************************/
+/*************************** General ***************************/
+/***************************************************************/
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Lora:ital,wght@0,400..700;1,400..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap');
+
+:root {
+    --cloud : rgb(244, 244, 253);
+    --iris : rgba(77, 90, 229, 1);
+    --lightslate : rgb(142, 143, 153);
+    --cloud : rgba(244, 244, 253, 1);
+    --cornflower : rgba(231, 233, 252, 1);
+    --navyblue : rgba(46, 47, 66, 1);
+    --green : rgba(49, 208, 170, 1);
+    --ocean : rgba(64, 75, 191, 1);
+    --slate : rgba(67, 68, 85, 1);
+    --letterspacing : 0.02em;
+    --fontsize : 16px;
+    --lineheight : 1.5;
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+p {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: var(--fontsize);
+    letter-spacing: var(--letterspacing);
+    line-height: var(--lineheight);
+    font-weight: 400;
+    color : var(--slate);
+}
+h1 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 56px;
+    line-height: 1.07;
+    letter-spacing: var(--letterspacing);
+}
+h2 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 36px;
+    letter-spacing: var(--letterspacing);
+    line-height: 1.11;
+    color : var(--navyblue);
+}
+h3 {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: var(--letterspacing);
+    line-height: 1.2;
+    color : var(--navyblue);
+}
+*{
+    margin : 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+    font-style: normal;
+}
+ul {
+    margin : 0;
+    padding: 0;
+    list-style: none;
+}
+img, svg {
+    display: block;
+}
+button {
+    cursor: pointer;
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-size: var(--fontsize);
+    letter-spacing: 0.04em;
+    line-height: var(--lineheight);
+}
+.container {
+    margin : 0 auto;
+    width: 1440px;
+}
+
+/****************************************************************/
+/*************************** Sections ***************************/
+/****************************************************************/
+
+/*************************** Header ***************************/
+.container:nth-child(1) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 332px;
+}
+.container:nth-child(1) .logo {
+    font-family:Raleway ,Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    font-size: 18px;
+    line-height: 1.166;
+}
+.container:nth-child(1) .content {
+    display: flex;
+    flex-direction: row;
+    gap: 76px;
+    margin: 24px 0;
+}
+.container:nth-child(1) .content .nav-bar ul {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    color: var(--navyblue);
+}
+.container:nth-child(1) .content .logo {
+
+}
+.container:nth-child(1) .content .logo span {
+
+}
+.container:nth-child(1) .address {
+    font-family: Roboto, Raleway, Arial, sans-serif;
+    font-weight: 400;
+    display: flex;
+    flex-direction: row;
+    gap : 40px
+}
+.container:nth-child(1) .logo {
+    color : var(--iris);
+}
+.container:nth-child(1) .logo span {
+    color : var(--navyblue);
+}
+.address a {
+    color : var(--slate);
+}
+
+/*************************** Section-one ***************************/
+.container:nth-child(2) .content:nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;  
+    gap : 48px;
+    padding: 188px 472px;
+    color : white;
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url("../images/img11.jpg");
+    background-size: cover;
+}
+.container:nth-child(2) .content:nth-child(1) h1 {
+    text-align: center;
+}
+.container:nth-child(2) .content:nth-child(1) button {
+    color : white;
+    background-color: var(--iris);
+    padding: 16px 32px;
+    border-radius: 4px;
+}
+/*************************** Section-two ***************************/
+.container:nth-child(2) .content:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container:nth-child(2) .content:nth-child(2) ul {
+    display: flex;
+    gap : 24px;
+    margin : 120px 0 120px 0;
+}
+.container:nth-child(2) .content:nth-child(2) ul li {
+    width: 264px;
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+
+}
+.container:nth-child(2) .content:nth-child(2) ul li .svgcont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    border: 1px solid var(--lightslate);
+    border-radius: 4px;
+    background-color: var(--cloud);
+}
+.container:nth-child(2) .content:nth-child(2) ul li .svgcont .icon {
+    width: 64px;
+    height: 64px;
+}
+
+/*************************** Section-three ***************************/
+.container:nth-child(2) .content:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap : 72px;
+    background-color: var(--cloud);
+    padding-bottom: 120px;
+}
+.container:nth-child(2) .content:nth-child(3) h2 {
+    padding-top: 120px;
+}
+.container:nth-child(2) .content:nth-child(3) ul {
+    display: flex;
+    flex-direction: row;
+    gap:24px;
+}
+.container:nth-child(2) .card {
+    box-shadow: 0 2px 1px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16);
+}
+.container:nth-child(2) .content:nth-child(3) ul .card {
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding-bottom: 32px;
+}
+.container:nth-child(2) .content:nth-child(3) ul .card h3 {
+    padding-top: 16px;
+}
+.container:nth-child(2) .content:nth-child(3) .social {
+    display: flex;
+    flex-direction: row;
+    gap  : 24px;
+    align-items: center;
+    justify-content: center;
+    margin : 0;
+    padding: 0;
+}
+.container:nth-child(2) .content:nth-child(3) .social li {
+    overflow: hidden;
+}
+.container:nth-child(2) .content:nth-child(3) .social li a {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--iris);
+    border-radius: 50%;
+}
+.container:nth-child(2) .content:nth-child(3) .social .icon {
+    width: 16px;
+    height: 16px;
+}
+/*************************** Section-four ***************************/
+.container:nth-child(2) .content:nth-child(4) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 0;
+    gap : 72px;
+}
+.container:nth-child(2) .content:nth-child(4) ul {
+    display: flex;
+    flex-wrap: wrap;  
+    column-gap: 24px;  
+    row-gap: 48px;     
+    list-style: none;
+    margin: 0 156px;
+}
+.container:nth-child(2) .content:nth-child(4) ul li {
+    flex-basis: calc((100% - (2 * 24px)) / 3);
+    border: 1px solid var(--cornflower);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--cornflower);
+    border-top: 0;
+}
+.container:nth-child(2) .content:nth-child(4) ul li img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+.container:nth-child(2) .content:nth-child(4) ul li h3 {
+    margin-left: 16px;
+    padding: 32px 0 8px 0;
+}
+.container:nth-child(2) .content:nth-child(4) ul li p {
+    margin-left: 16px;
+    padding: 0 0 32px 0;
+}
+.inner {
+    color : var(--cloud);
+}
+
+/*************************** Footer ***************************/
+.container:nth-child(3) {
+    background-color: var(--navyblue);
+    display: flex;
+    gap : 120px;
+}
+.container:nth-child(3) .fcontainer {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    color : white;
+    display: flex;
+    flex-direction: column;
+    gap : 16px
+}
+.container:nth-child(3) .fcontainer:nth-child(1) {
+    margin-left: 156px;
+}
+.container:nth-child(3) .fcontainer:nth-child(1) .logo {
+    font-family: Raleway, Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color : var(--iris)
+}
+.container:nth-child(3) .fcontainer:nth-child(1) .logo span {
+    color : white;
+}
+.container:nth-child(3) .fcontainer:nth-child(1) p {
+    width: 264px;
+    color : var(--cloud);
+}
+.container:nth-child(3) .social {
+    display: flex;
+    gap : 16px
+}
+.container:nth-child(3) .social li {
+    background-color: var(--iris);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container:nth-child(3) .social .icon {
+    width: 24px;
+    height: 24px;
+}
+.container:nth-child(3) .fcontainer:nth-child(2) p {
+    font-weight: 500;
+    color : white;
+}
+
+/**************************************************************/
+/*************************** Others ***************************/
+/**************************************************************/
+
+/*************************** Header ***************************/
+.nav-bar a {
+    position: relative;
+}
+.nav-bar a.active {
+    color : var(--ocean);
+}
+.nav-bar a::after {
+    color : var(--ocean);
+    position: absolute;
+    width: 0;
+    content: "";
+    left: 0;
+    bottom: -10px;
+    height: 2px;
+    background-color: currentColor;
+}
+.nav-bar a.active::after{
+    width: 100%;
+}
+.nav-bar li a:hover {
+    color : var(--ocean);
+}
+.address a:hover {
+    color : var(--ocean);
+}
+/*************************** Section-one ***************************/
+.container:nth-child(2) .content:nth-child(1) button:hover {
+    background-color: var(--ocean);
+}
+/*************************** Section-two ***************************/
+/*************************** Section-three ***************************/
+.container:nth-child(2) .content:nth-child(3) .social li:hover a{
+    background-color: var(--ocean);
+}
+/*************************** Section-four ***************************/
+.container:nth-child(2) .content:nth-child(4) .outter {
+    position: relative;
+    overflow: hidden;
+}
+.container:nth-child(2) .content:nth-child(4) .inner {
+    background-color: var(--iris);
+    padding: 40px 32px;
+    padding-bottom: 0;
+    text-align: justify;
+    position: absolute;
+    top :0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateY(100%);
+    transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.container:nth-child(2) .content:nth-child(4) li:hover .inner {
+    transform: translateY(0);
+}
+.container:nth-child(2) .content:nth-child(4) li:hover {
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+/*************************** Footer *********************/
+.container:nth-child(3) li:hover {
+    background-color: var(--green);
+}
